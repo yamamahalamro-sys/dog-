@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loving Homes - المرافق</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            background: #f4f4f4; 
+            padding-top: 60px; 
+            overflow-x: hidden;
+        }
+        
+        nav { 
+            background: #2c3e50; 
+            position: fixed; 
+            top: 0; 
+            width: 100%; 
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        nav ul { 
+            list-style: none; 
+            margin: 0; 
+            padding: 0; 
+            display: flex; 
+            justify-content: flex-start; 
+            overflow-x: auto;
+            white-space: nowrap;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        nav ul::-webkit-scrollbar {
+            display: none;
+        }
+
+        nav li a { 
+            display: inline-block;
+            color: white; 
+            padding: 15px 15px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            font-size: 13px;
+            transition: all 0.3s ease; 
+        }
+
+        nav li a:hover { 
+            background: #e67e22; 
+            color: #fff;
+        }
+
+        header { background: #2c3e50; color: white; padding: 20px; text-align: center; border-bottom: 5px solid #e67e22; }
+        
+        .main-content { 
+            max-width: 90%; 
+            width: 1000px;
+            margin: 20px auto; 
+            background: white; 
+            padding: 20px; 
+            border-radius: 15px; 
+            text-align: center; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05); 
+            box-sizing: border-box;
+        }
+        
+        .video-box { 
+            width: 100%; 
+            max-width: 700px; 
+            margin: 20px auto; 
+            background: #000; 
+            border: 3px solid #34495e;
+            border-radius: 15px; 
+            overflow: hidden;
+        }
+        
+        video { width: 100%; height: auto; display: block; }
+
+        .grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); 
+            gap: 15px; 
+            margin-top: 25px; 
+            text-align: right; 
+        }
+
+        .box { 
+            padding: 15px; 
+            border-right: 4px solid #e67e22; 
+            background: #fffaf5; 
+            border-radius: 5px; 
+            transition: 0.3s; 
+        }
+
+        .box:hover { background: #fff1e6; }
+
+        .box h3 { font-size: 1.1rem; margin-top: 0; }
+        .box p { font-size: 0.9rem; margin-bottom: 0; }
+
+        @media (min-width: 769px) {
+            body { padding-top: 80px; }
+            nav ul { justify-content: center; }
+            nav li a { font-size: 14px; padding: 20px 15px; }
+            .main-content { padding: 30px; }
+            .grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+            header { padding: 30px; }
+            .video-box { border-width: 5px; }
+        }
+    </style>
+</head>
+<body>
+   
+    <nav id="navbar">
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="facilities.html">المرافق</a></li>
+            <li><a href="gallery.html">معرض الصور</a></li>
+            <li><a href="packages.html">الباقات</a></li>
+            <li><a href="services.html">الخدمات</a></li>
+            <li><a href="booking.html">الحجز</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+            <li><a href="reviews.html">التقييمات</a></li>
+        </ul>
+    </nav>
+
+    <header><h1>مرافقنا ومنتجاتنا</h1></header>
+
+    <div class="main-content">
+        <h2>جولة فيديو داخل Loving Homes</h2>
+        
+        <div class="video-box">
+            <video controls width="100%">
+                <source src="hotel.mp4" type="video/mp4">
+                <source src="hotel.webm" type="video/webm">
+                للأسف، متصفحك لا يدعم تشغيل هذا الفيديو.
+            </video>
+        </div>
+
+        <div class="grid">
+            <div class="box"><h3>صالة حلاقة</h3><p>عناية فائقة وتدليل لكلبك.</p></div>
+            <div class="box"><h3>غرف مكيفة</h3><p>تدفئة أرضية وتلفزيون للترفيه.</p></div>
+            <div class="box"><h3>بيطرة</h3><p>رعاية طبية متاحة 24 ساعة.</p></div>
+            <div class="box"><h3>مراعي</h3><p>مساحات شاسعة وآمنة تماماً.</p></div>
+        </div>
+    </div>
+</body>
+</html>

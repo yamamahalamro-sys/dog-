@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loving Homes - الحجز</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            background: #f0f2f5; 
+            margin: 0; 
+            padding-top: 70px; 
+            overflow-x: hidden; 
+        }
+        
+        header { 
+            background: #2c3e50; 
+            color: white; 
+            padding: 20px; 
+            text-align: center; 
+        }
+        
+        nav { 
+            background: #34495e; 
+            position: fixed; 
+            top: 0; 
+            width: 100%; 
+            z-index: 1000; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2); 
+        }
+        
+        nav ul { 
+            display: flex; 
+            justify-content: flex-start; 
+            list-style: none; 
+            margin: 0; 
+            padding: 0; 
+            overflow-x: auto; 
+            white-space: nowrap; 
+            -webkit-overflow-scrolling: touch; 
+        }
+
+        nav ul::-webkit-scrollbar {
+            display: none;
+        }
+        
+        nav a { 
+            color: white; 
+            padding: 15px 18px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            display: inline-block; 
+            transition: 0.3s; 
+            font-size: 0.9rem; 
+        }
+        
+        nav a:hover { 
+            background: #e67e22; 
+        }
+        
+        .form-wrap { 
+            max-width: 90%; 
+            width: 600px; 
+            margin: 30px auto; 
+            background: white; 
+            padding: 25px; 
+            border-radius: 12px; 
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1); 
+            box-sizing: border-box; 
+        }
+        
+        input, select, textarea { 
+            width: 100%; 
+            padding: 12px; 
+            margin: 10px 0; 
+            border: 1px solid #ccc; 
+            border-radius: 6px; 
+            box-sizing: border-box; 
+            font-size: 1rem; 
+        }
+        
+        button { 
+            background: #e67e22; 
+            color: white; 
+            border: none; 
+            padding: 15px; 
+            width: 100%; 
+            border-radius: 6px; 
+            font-size: 1.1em; 
+            cursor: pointer; 
+            font-weight: bold; 
+        }
+
+        @media (min-width: 769px) {
+            nav ul {
+                justify-content: center; 
+            }
+            .form-wrap {
+                margin: 40px auto;
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+ <nav id="navbar">
+    <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="facilities.html">المرافق</a></li>
+        <li><a href="gallery.html">معرض الصور</a></li>
+        <li><a href="packages.html">الباقات</a></li>
+        <li><a href="services.html">الخدمات</a></li>
+        <li><a href="booking.html">الحجز</a></li>
+        <li><a href="contact.html">اتصل بنا</a></li>
+        <li><a href="reviews.html">التقييمات</a></li>
+    </ul>
+</nav>
+
+    <header><h1>احجز الآن</h1></header>
+    <div class="form-wrap">
+        <h2>طلب حزمة مخصصة</h2>
+        <p>للإقامات الطويلة أو المتطلبات الإضافية، يرجى ملء النموذج أدناه.</p>
+        <form id="bookingForm">
+            <input type="text" placeholder="اسم صاحب الكلب" required>
+            <select required>
+                <option value="" disabled selected>اختر نوع الباقة</option>
+                <option>المميزة</option>
+                <option>الكلاسيكية</option>
+                <option>مخصصة</option>
+            </select>
+            <textarea placeholder="أضف أي تفاصيل أو متطلبات إضافية" rows="4"></textarea>
+            <button type="submit">إرسال الطلب</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('bookingForm').onsubmit = function(e) {
+            e.preventDefault();
+            alert('تم إرسال طلب الحجز بنجاح. سنقوم بالتواصل معك لتأكيد الموعد.');
+        };
+    </script>
+</body>
+</html>```

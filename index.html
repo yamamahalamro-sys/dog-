@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loving Homes - الرئيسية</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            background: #f4f7f6; 
+            color: #333; 
+            padding-top: 60px; 
+            overflow-x: hidden;
+        }
+
+        nav { 
+            background: #34495e; 
+            position: fixed; 
+            top: 0; 
+            width: 100%; 
+            z-index: 1000; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2); 
+            transition: all 0.4s ease;
+        }
+
+        nav ul { 
+            display: flex; 
+            justify-content: flex-start; 
+            list-style: none; 
+            margin: 0; 
+            padding: 0; 
+            overflow-x: auto;
+            white-space: nowrap;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        nav ul::-webkit-scrollbar {
+            display: none;
+        }
+
+        nav a { 
+            color: white; 
+            padding: 15px 18px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            display: inline-block;
+            transition: 0.3s; 
+            font-size: 14px;
+        }
+
+        nav a:hover { 
+            background: #e67e22; 
+        }
+
+        header { 
+            background: #2c3e50; 
+            color: white; 
+            padding: 40px 15px; 
+            text-align: center; 
+            border-bottom: 5px solid #e67e22; 
+        }
+        
+        header h1 { font-size: 2rem; margin: 0; }
+
+        #typing-text {
+            font-size: 1rem;
+            color: #e67e22;
+            font-weight: bold;
+            min-height: 1.5em;
+            margin-top: 10px;
+        }
+
+        .hero { position: relative; text-align: center; color: white; width: 100%; }
+        .hero img { width: 100%; height: 300px; object-fit: cover; filter: brightness(60%); }
+        .hero-text { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 90%; }
+        .hero-text h2 { font-size: 1.5rem; margin-bottom: 10px; }
+        .hero-text p { font-size: 0.9rem; }
+        
+        .content { 
+            max-width: 90%; 
+            margin: 20px auto; 
+            padding: 20px; 
+            background: white; 
+            border-radius: 15px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+            text-align: center; 
+            box-sizing: border-box;
+        }
+
+        .content h2 { font-size: 1.4rem; }
+        .content p { font-size: 1rem; line-height: 1.6; }
+        
+        .btn-main {
+            display: inline-block;
+            padding: 10px 25px;
+            background: #e67e22;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            margin-top: 15px;
+            transition: 0.3s;
+            font-size: 0.9rem;
+        }
+        .btn-main:hover { background: #d35400; transform: translateY(-3px); }
+
+        @media (min-width: 769px) {
+            body { padding-top: 80px; }
+            nav ul { justify-content: center; }
+            nav a { padding: 15px 20px; font-size: 16px; }
+            header { padding: 60px 20px; }
+            header h1 { font-size: 3rem; }
+            #typing-text { font-size: 1.2em; }
+            .hero img { height: 450px; }
+            .hero-text h2 { font-size: 2.5rem; }
+            .hero-text p { font-size: 1.2rem; }
+            .content { max-width: 1000px; padding: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav id="navbar">
+    <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="facilities.html">المرافق</a></li>
+        <li><a href="gallery.html">معرض الصور</a></li>
+        <li><a href="packages.html">الباقات</a></li>
+        <li><a href="services.html">الخدمات</a></li>
+        <li><a href="booking.html">الحجز</a></li>
+        <li><a href="contact.html">اتصل بنا</a></li>
+        <li><a href="reviews.html">التقييمات</a></li>
+    </ul>
+</nav>
+
+    <header>
+        <h1>Loving Homes</h1>
+        <p id="typing-text"></p> 
+    </header>
+
+    <div class="hero">
+        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b" alt="فندق الكلاب">
+        <div class="hero-text">
+            <h2>مرحباً بكم في بيت كلبكم الثاني</h2>
+            <p>رعاية ملكية ومرافق متطورة تضمن سعادة أصدقائكم الأوفياء</p>
+            <a href="booking.html" class="btn-main">احجز الآن</a>
+        </div>
+    </div>
+
+    <div class="content">
+        <h2>لماذا تختارنا؟</h2>
+        <p>نحن نوفر بيئة آمنة ومريحة لكلبك، مع طاقم عمل متخصص متاح على مدار الساعة لخدمتكم.</p>
+    </div>
+
+    <script>
+        window.onscroll = function() {
+            let nav = document.getElementById("navbar");
+            if (window.pageYOffset > 50) {
+                nav.style.background = "#2c3e50";
+            } else {
+                nav.style.background = "#34495e";
+            }
+        };
+
+        const textArray = ["فندق الكلاب الفاخر في هونج كونج", "نعتني بكلبك كأنه فرد من عائلتنا", "أفضل تجربة إقامة لأليفك الوفي"];
+        let textIndex = 0;
+        let charIndex = 0;
+        const typingSpeed = 100;
+        const targetElement = document.getElementById("typing-text");
+
+        function typeEffect() {
+            if (charIndex < textArray[textIndex].length) {
+                targetElement.textContent += textArray[textIndex].charAt(charIndex);
+                charIndex++;
+                setTimeout(typeEffect, typingSpeed);
+            } else {
+                setTimeout(eraseEffect, 2000);
+            }
+        }
+
+        function eraseEffect() {
+            if (charIndex > 0) {
+                targetElement.textContent = textArray[textIndex].substring(0, charIndex - 1);
+                charIndex--;
+                setTimeout(eraseEffect, 50);
+            } else {
+                textIndex = (textIndex + 1) % textArray.length;
+                setTimeout(typeEffect, 500);
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", typeEffect);
+    </script>
+</body>
+</html>

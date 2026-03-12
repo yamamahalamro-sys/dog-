@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loving Homes - معرض الصور النهائي</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Arial, sans-serif; 
+            margin: 0; 
+            background-color: #f9f9f9; 
+            padding-top: 60px; 
+            overflow-x: hidden;
+        }
+        
+        nav { 
+            background: #34495e; 
+            position: fixed; 
+            top: 0; 
+            width: 100%; 
+            z-index: 1000; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2); 
+        }
+
+        nav ul { 
+            display: flex; 
+            justify-content: flex-start; 
+            list-style: none; 
+            margin: 0; 
+            padding: 0; 
+            overflow-x: auto; 
+            white-space: nowrap; 
+            -webkit-overflow-scrolling: touch; 
+        }
+
+        nav ul::-webkit-scrollbar {
+            display: none;
+        }
+
+        nav a { 
+            color: white; 
+            padding: 15px 18px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            display: inline-block; 
+            transition: 0.3s; 
+            font-size: 14px;
+        }
+
+        nav a:hover { 
+            background: #e67e22; 
+        }
+        
+        header { 
+            background: #2c3e50; 
+            color: white; 
+            padding: 30px 15px; 
+            text-align: center; 
+            border-bottom: 5px solid #e67e22; 
+        }
+
+        header h1 { font-size: 1.8rem; margin: 0; }
+        header p { font-size: 0.9rem; margin-top: 10px; }
+        
+        .gallery { 
+            max-width: 1100px; 
+            margin: 20px auto; 
+            padding: 15px; 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 20px; 
+        }
+
+        .img-container { 
+            background: white; 
+            padding: 10px; 
+            border-radius: 10px; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+            text-align: center; 
+            box-sizing: border-box;
+        }
+
+        .img-container img { 
+            width: 100%; 
+            height: 230px; 
+            object-fit: cover; 
+            border-radius: 5px; 
+            display: block; 
+            background-color: #eee; 
+        }
+
+        .img-container p { 
+            margin: 15px 0 5px 0; 
+            font-weight: bold; 
+            color: #2c3e50; 
+            font-size: 1rem;
+        }
+
+        @media (min-width: 769px) {
+            body { padding-top: 80px; }
+            nav ul { justify-content: center; }
+            header { padding: 40px 20px; }
+            header h1 { font-size: 2.5rem; }
+            header p { font-size: 1.1rem; }
+            .gallery { gap: 25px; margin: 40px auto; }
+        }
+    </style>
+</head>
+<body>
+
+ <nav id="navbar">
+    <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="facilities.html">المرافق</a></li>
+        <li><a href="gallery.html">معرض الصور</a></li>
+        <li><a href="packages.html">الباقات</a></li>
+        <li><a href="services.html">الخدمات</a></li>
+        <li><a href="booking.html">الحجز</a></li>
+        <li><a href="contact.html">اتصل بنا</a></li>
+        <li><a href="reviews.html">التقييمات</a></li>
+    </ul>
+</nav>
+
+    <header>
+        <h1>معرض أصدقائنا السعداء</h1>
+        <p>صور حقيقية تعكس جودة الرعاية في Loving Homes</p>
+    </header>
+
+    <div class="gallery">
+        <div class="img-container">
+            <img src="rest.jpg" alt="راحة">
+            <p>مساحة هادئة ومريحة لأوقات الاستراحة.</p>
+        </div>
+        <div class="img-container">
+            <img src="friends.jpg" alt="صداقة">
+            <p>أجواء ممتعة لتكوين صداقات جديدة.</p>
+        </div>
+        <div class="img-container">
+            <img src="play.jpg" alt="نشاط">
+            <p>نشاط وحيوية في مساحاتنا الخارجية.</p>
+        </div>
+        <div class="img-container">
+            <img src="grooming.jpg" alt="جمال">
+            <p>عناية فائقة وخدمات الجمال .</p>
+        </div>
+        <div class="img-container">
+            <img src="food.jpg" alt="غذاء">
+            <p>وجبات غذائية متوازنة ومصممة بعناية.</p>
+        </div>
+        <div class="img-container">
+            <img src="training.jpg" alt="تدريب">
+            <p>جلسات احترافية للتدريب وتعديل السلوك.</p>
+        </div>
+    </div>
+
+</body>
+</html>
